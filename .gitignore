@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# when file ops run create from code
+fileIO/*txt
+# or
+# fileIO/firstfile.txt
+# fileIO/anotherfile.txt
+# fileIO/useopenwith.txt

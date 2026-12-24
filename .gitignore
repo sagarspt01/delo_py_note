@@ -224,6 +224,10 @@ __marimo__/
 
 # when file ops run create from code
 fileIO/*txt
+fileIO/*csv
+fileIO/*bin
+fileIO/*parquet
+fileIO/binaryfile
 # or
 # fileIO/firstfile.txt
 # fileIO/anotherfile.txt
